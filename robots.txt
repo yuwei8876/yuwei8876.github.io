@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yuwei8876.github.io/muxi-xipan-hotel/sitemap.xml
